@@ -1,0 +1,10 @@
+version: 1
+common:
+  resourcesPath: ./resources
+apps:
+  - appID: advent-challenge-03
+    appDirPath: .
+    appPort: 5103
+    daprHTTPPort: 35103
+    daprGRPCPort: 45103
+    command: ["npm", "run", "dev"]
