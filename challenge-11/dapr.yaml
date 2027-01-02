@@ -1,0 +1,16 @@
+version: 1
+common:
+  resourcesPath: ./resources
+apps:
+  - appID: station
+    appDirPath: .
+    appPort: 5111
+    daprHTTPPort: 35111
+    daprGRPCPort: 45111
+    command: ["npm", "run", "dev:station"]
+  - appID: southern-workshop
+    appDirPath: .
+    appPort: 5112
+    daprHTTPPort: 35112
+    daprGRPCPort: 45112
+    command: ["npm", "run", "dev:southern-workshop"]

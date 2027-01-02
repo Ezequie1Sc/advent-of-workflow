@@ -1,0 +1,42 @@
+{
+  "name": "advent-of-workflow-challenge-11",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start:station": "node dist/station/index.js",
+    "start:southern-workshop": "node dist/southern-workshop/index.js",
+    "dev:station": "ts-node src/station/index.ts",
+    "dev:southern-workshop": "ts-node src/southern-workshop/index.ts",
+    "test": "jest --runInBand",
+    "test:unit": "jest --runInBand tests/unit",
+    "lint": "eslint src tests --ext .ts",
+    "format": "prettier --check \"**/*.{ts,json,md,yml,yaml}\"",
+    "format:write": "prettier --write \"**/*.{ts,json,md,yml,yaml}\""
+  },
+  "dependencies": {
+    "@dapr/dapr": "3.19.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^24.10.1",
+    "@typescript-eslint/eslint-plugin": "^8.46.4",
+    "@typescript-eslint/parser": "^8.46.4",
+    "eslint": "^9.39.1",
+    "jest": "^29.7.0",
+    "prettier": "^3.6.2",
+    "ts-jest": "^29.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.ts"
+    ],
+    "clearMocks": true
+  }
+}
