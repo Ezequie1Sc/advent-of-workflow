@@ -1,0 +1,16 @@
+version: 1
+common:
+  resourcesPath: ./resources
+apps:
+  - appID: station
+    appDirPath: .
+    appPort: 5121
+    daprHTTPPort: 35121
+    daprGRPCPort: 45121
+    command: ["npm", "run", "dev:station"]
+  - appID: hangar
+    appDirPath: .
+    appPort: 5122
+    daprHTTPPort: 35122
+    daprGRPCPort: 45122
+    command: ["npm", "run", "dev:hangar"]
